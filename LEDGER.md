@@ -53,3 +53,11 @@
 - main.ts written fresh in two messages (initial write, then improved with dash guard + count logging).
 - No commit, push, bundle, check, or submit done by this build; no `makefun record` run. No keypair or API key printed.
 - No file under ~/workspace/makefun/entries/ from earlier competitions was read. Kit harness tarball not extracted.
+
+## Submission
+
+- Submission: 01a2306e-6070-7402-a849-01ffef2646d9
+- Commit: c71d69dd3d8cd575becd6e72292ea10c54840de8
+- Repo: https://github.com/lukmannurh/u-ronigrv-the-friday-afternoon-alibi-aa9a426d
+- Claim code: AF-PH49Q-QY8P4-NPM5P-ZJ0P7
+- Submitted: 2026-12-01T07:08:07.349Z (parent pipeline)
